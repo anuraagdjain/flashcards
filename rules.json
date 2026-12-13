@@ -48,5 +48,10 @@
     "id": "lle-lla-lte",
     "title": "Endings define the action",
     "body": "-lle means 'to / onto', -lla/-llä means 'on', and -lte/-ltä means 'from'. Example: hellalle (onto the stove), hellalla (on the stove), hellalte (from the stove)."
+  },
+  {
+    "id": "weekday-na",
+    "title": "On a day of the week",
+    "body": "Add -na to a day of the week to say 'on <day>'. Example: lauantai + na → lauantaina (on Saturday). The same logic applies to parts of the day: tänä iltana (tonight) and tänä aamuna (this morning)."
   }
 ]

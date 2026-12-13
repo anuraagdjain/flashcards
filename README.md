@@ -10,10 +10,20 @@ A minimal Finnish → English flashcard app. Black-and-white monospace theme, ke
 - Vitest
 - Cloudflare Workers static assets via Wrangler
 
+## Requirements
+
+**Use nvm with Node 26.** The repo pins `26.13.1` in `.nvmrc`, and the toolchain (notably Vitest 4) needs it — the system Node is too old and `npm test` will fail with a `styleText` import error.
+
+```bash
+nvm install 26      # once, if you don't have Node 26 yet
+nvm use 26          # do this in every new shell
+node -v             # should print v26.x.x
+```
+
 ## Run locally
 
 ```bash
-nvm use
+nvm use             # picks up .nvmrc (Node 26)
 npm install
 npm run dev
 ```

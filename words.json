@@ -921,7 +921,7 @@
   },
   {
     "finnish": "kohta",
-    "english": "soon"
+    "english": "soon / spot / place"
   },
   {
     "finnish": "katsoa",
@@ -1073,7 +1073,7 @@
   },
   {
     "finnish": "pitää",
-    "english": "to need / to keep"
+    "english": "to like / to hold / to keep / must; have to"
   },
   {
     "finnish": "jaksaa",
@@ -1726,5 +1726,321 @@
   {
     "finnish": "autonvuokraus",
     "english": "car rental"
+  },
+  {
+    "finnish": "elokuva",
+    "english": "movie"
+  },
+  {
+    "finnish": "ensi-ilta",
+    "english": "premiere of a film"
+  },
+  {
+    "finnish": "voi vitsi",
+    "english": "oh shoot"
+  },
+  {
+    "finnish": "entä",
+    "english": "what / how about?"
+  },
+  {
+    "finnish": "nähdä",
+    "english": "to see"
+  },
+  {
+    "finnish": "maanantai",
+    "english": "monday"
+  },
+  {
+    "finnish": "tiistai",
+    "english": "tuesday"
+  },
+  {
+    "finnish": "keskiviikko",
+    "english": "wednesday"
+  },
+  {
+    "finnish": "torstai",
+    "english": "thursday"
+  },
+  {
+    "finnish": "perjantai",
+    "english": "friday"
+  },
+  {
+    "finnish": "lauantai",
+    "english": "saturday"
+  },
+  {
+    "finnish": "sunnuntai",
+    "english": "sunday"
+  },
+  {
+    "finnish": "tammikuu",
+    "english": "january"
+  },
+  {
+    "finnish": "helmikuu",
+    "english": "february"
+  },
+  {
+    "finnish": "maaliskuu",
+    "english": "march"
+  },
+  {
+    "finnish": "huhtikuu",
+    "english": "april"
+  },
+  {
+    "finnish": "toukokuu",
+    "english": "may"
+  },
+  {
+    "finnish": "kesäkuu",
+    "english": "june"
+  },
+  {
+    "finnish": "heinäkuu",
+    "english": "july"
+  },
+  {
+    "finnish": "elokuu",
+    "english": "august"
+  },
+  {
+    "finnish": "syyskuu",
+    "english": "september"
+  },
+  {
+    "finnish": "lokakuu",
+    "english": "october"
+  },
+  {
+    "finnish": "marraskuu",
+    "english": "november"
+  },
+  {
+    "finnish": "joulukuu",
+    "english": "december"
+  },
+  {
+    "finnish": "kirpputori",
+    "english": "flea market"
+  },
+  {
+    "finnish": "laituri",
+    "english": "platform / pier"
+  },
+  {
+    "finnish": "sairaala",
+    "english": "hospital"
+  },
+  {
+    "finnish": "oikealle",
+    "english": "to the right"
+  },
+  {
+    "finnish": "suoraan",
+    "english": "straight ahead"
+  },
+  {
+    "finnish": "vasemmalle",
+    "english": "to the left"
+  },
+  {
+    "finnish": "keskipäivä",
+    "english": "noon"
+  },
+  {
+    "finnish": "keskiyö",
+    "english": "midnight"
+  },
+  {
+    "finnish": "hylly",
+    "english": "shelf"
+  },
+  {
+    "finnish": "vaikka",
+    "english": "although / even though"
+  },
+  {
+    "finnish": "kirjastovirkailija",
+    "english": "librarian"
+  },
+  {
+    "finnish": "näkyy",
+    "english": "to be seen"
+  },
+  {
+    "finnish": "tietoasiantuntija",
+    "english": "information expert"
+  },
+  {
+    "finnish": "työskennellä",
+    "english": "work"
+  },
+  {
+    "finnish": "varasto",
+    "english": "storage"
+  },
+  {
+    "finnish": "lainata",
+    "english": "to borrow / to checkout / to lend"
+  },
+  {
+    "finnish": "totta kai",
+    "english": "of course"
+  },
+  {
+    "finnish": "tuolla",
+    "english": "over there"
+  },
+  {
+    "finnish": "eikä",
+    "english": "neither / nor (ei...eikä...)"
+  },
+  {
+    "finnish": "löydä",
+    "english": "find"
+  },
+  {
+    "finnish": "pyytää",
+    "english": "request"
+  },
+  {
+    "finnish": "kiva",
+    "english": "nice"
+  },
+  {
+    "finnish": "tiivistelmä",
+    "english": "abstract / synopsis"
+  },
+  {
+    "finnish": "pelkää",
+    "english": "is afraid"
+  },
+  {
+    "finnish": "juttu",
+    "english": "story"
+  },
+  {
+    "finnish": "tarkistaa",
+    "english": "check"
+  },
+  {
+    "finnish": "mahtavaa",
+    "english": "awesome"
+  },
+  {
+    "finnish": "ensin",
+    "english": "at first"
+  },
+  {
+    "finnish": "ohjaaja",
+    "english": "supervisor"
+  },
+  {
+    "finnish": "loma",
+    "english": "vacation"
+  },
+  {
+    "finnish": "vanheta",
+    "english": "to get older"
+  },
+  {
+    "finnish": "hallita",
+    "english": "to rule / manage"
+  },
+  {
+    "finnish": "häiritä",
+    "english": "to bother / disturb"
+  },
+  {
+    "finnish": "valita",
+    "english": "to choose / pick"
+  },
+  {
+    "finnish": "punnita",
+    "english": "to weigh"
+  },
+  {
+    "finnish": "harkita",
+    "english": "to consider"
+  },
+  {
+    "finnish": "kenkä",
+    "english": "shoe"
+  },
+  {
+    "finnish": "halpa",
+    "english": "cheap"
+  },
+  {
+    "finnish": "ansaita",
+    "english": "to deserve"
+  },
+  {
+    "finnish": "parempi",
+    "english": "better"
+  },
+  {
+    "finnish": "kylmetä",
+    "english": "chill / get colder"
+  },
+  {
+    "finnish": "aleta",
+    "english": "to drop / fall / lower (level, price, temperature)"
+  },
+  {
+    "finnish": "tyhjetä",
+    "english": "to clear / to empty"
+  },
+  {
+    "finnish": "vähentyä",
+    "english": "to decrease (in quantity)"
+  },
+  {
+    "finnish": "pienetä",
+    "english": "to shrink"
+  },
+  {
+    "finnish": "matala",
+    "english": "low"
+  },
+  {
+    "finnish": "sänky",
+    "english": "bed"
+  },
+  {
+    "finnish": "liian",
+    "english": "too (intensity): liian iso = too big, liian matala = too low"
+  },
+  {
+    "finnish": "kirppu",
+    "english": "flea"
+  },
+  {
+    "finnish": "tori",
+    "english": "market"
+  },
+  {
+    "finnish": "tietysti",
+    "english": "of course"
+  },
+  {
+    "finnish": "arvata",
+    "english": "to guess"
+  },
+  {
+    "finnish": "lähellä",
+    "english": "near / close to"
+  },
+  {
+    "finnish": "punainen risti",
+    "english": "the red cross"
+  },
+  {
+    "finnish": "piste",
+    "english": "dot / point"
   }
 ]

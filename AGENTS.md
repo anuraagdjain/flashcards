@@ -48,6 +48,8 @@ again: number
 
 ## Commands
 
+Use nvm with Node 26 (`nvm install 26` once, then `nvm use 26` in every new shell). `.nvmrc` pins `26.13.1`. The system Node is too old — Vitest 4 fails with a `styleText` import error on it. Always check `node -v` before running these:
+
 - `npm run dev` — next dev
 - `npm test` — vitest
 - `npm run build` — static export to `./out`

@@ -18,5 +18,15 @@
     "id": "verb-type-4",
     "title": "Verb type 4",
     "body": "Vowel + -ta/-tä: remove the t, then add the type 1 ending. Examples: pelata → pelaa, haluta → halua. In the hän form, if it ends in -aa/-ää, add no ending; otherwise add the ending."
+  },
+  {
+    "id": "verb-type-5",
+    "title": "Verb type 5",
+    "body": "Endings -ita/-itä: remove only the final a/ä and add -se to get the stem. Examples: tarvita → tarvitse, valita → valitse. Then add the personal ending as in type 1: tarvitsen (minä), tarvitset (sinä), tarvitsee (hän)."
+  },
+  {
+    "id": "verb-type-6",
+    "title": "Verb type 6",
+    "body": "An uncommon type with only a handful of verbs. Endings -eta/-etä: remove only -ta/-tä and add -ne to get the stem. Example: vanheta → vanhene. Then add the personal ending as in type 1: vanhenen (minä), vanhenet (sinä), vanhenee (hän)."
   }
 ]
